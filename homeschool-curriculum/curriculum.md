@@ -30,9 +30,9 @@ Vocabulary at age 5 predicts reading comprehension at 15 — and it is built alm
 
 ### Learning to read: the code · ages 4–7
 
-English is a code, and the evidence is unambiguous: teach it explicitly and systematically — sounds first, blending, decodable practice. Skip guessing-from-pictures entirely. Twenty focused minutes a day lands most children in fluent reading within 18 months.
+English is a code, and the evidence is unambiguous: teach it explicitly and systematically — sounds first, blending, decodable practice (d≈0.41 overall, and roughly double when started early vs after age 7). Skip guessing-from-pictures entirely. The deeper prize is Share's self-teaching hypothesis: the effortful act of decoding is itself how children begin teaching themselves new words — reading instruction is the first installation of the self-learning engine.
 
-**Lineage:** National Reading Panel (2000); England's systematic-synthetic-phonics mandate and Year-1 phonics screening check — the one national reading policy worth copying whole.
+**Lineage:** Castles, Rastle & Nation 2018 ('Ending the Reading Wars'); National Reading Panel meta-analysis (early start d=0.55 vs 0.27 late); England's synthetic-phonics mandate and Year-1 screening check — the one national reading policy worth copying whole.
 
 **Milestones — you’ll know it’s working when…**
 
@@ -45,6 +45,7 @@ English is a code, and the evidence is unambiguous: teach it explicitly and syst
 - **Teach Your Child to Read in 100 Easy Lessons** — spartan but famously effective; ~20 min/day
 - **Logic of English Foundations** — phonics + handwriting + spelling, beautifully sequenced
 - **All About Reading** — gentler, scripted, multisensory alternative
+- **The Ordinary Parent's Guide to Teaching Reading** — the budget option, and a solid one
 - **Bob Books & decodable readers** — success the child can hold in their hands
 
 ### Handwriting, spelling & copywork · ages 4–9
@@ -145,7 +146,9 @@ The second literacy. The world's best math education (Singapore, Japan) rests on
 
 ### Number sense before numerals · ages 2–6
 
-Math begins in the hands and the kitchen: counting real things, subitizing dot patterns, splitting snacks fairly, building with blocks, playing board games (linear number-path games measurably build number line intuition). No worksheets required — or wanted.
+Math begins in the hands and the kitchen: counting real things, subitizing dot patterns, splitting snacks fairly, building with blocks, playing board games (linear number-path games measurably build number line intuition). No worksheets required — or wanted. Worth knowing: preschool math knowledge predicts later school success into high school — and predicts later reading better than early reading skills do.
+
+**Lineage:** Clements & Sarama's learning trajectories: meet the child at their developmental level, not their age — trajectory-based programs have shown 1–2 SD gains.
 
 **Milestones — you’ll know it’s working when…**
 
@@ -158,6 +161,7 @@ Math begins in the hands and the kitchen: counting real things, subitizing dot p
 - **Cuisenaire rods & pattern blocks** — quantities as objects you can hold
 - **Board & card games** — Chutes and Ladders to Uno — the research-approved curriculum
 - **Bedtime Math** — one juicy problem a night, like a story
+- **LearningTrajectories.org (Clements & Sarama)** — free: see exactly where your child is and what comes next
 
 ### Concrete → pictorial → abstract · ages 5–9
 
@@ -199,7 +203,7 @@ Japan's insight: one rich problem wrestled with beats twenty drilled. Normalize 
 
 ### Mastery pace & the ramp to algebra · ages 9–16
 
-Bloom showed tutored students beat classrooms by two standard deviations — and mastery pacing is most of the mechanism. At home you have it by default: advance on demonstrated mastery, not birthdays. Algebra when ready (sometimes 11, sometimes 14 — both fine), then the child increasingly drives.
+The evidence behind the homeschool advantage: in Bloom's classic experiments, mastery pacing with frequent testing and feedback — even without a tutor — was worth about a full standard deviation. At home you have it by default: advance on demonstrated mastery, not birthdays, and loop back until gaps close. Algebra when ready (sometimes 11, sometimes 14 — both fine), then the child increasingly drives.
 
 **Milestones — you’ll know it’s working when…**
 
@@ -546,7 +550,7 @@ Judgment is built by graduated real risk: climbing trees, whittling, cooking on 
 
 ### Habits & executive function · ages 2–12
 
-Charlotte Mason called habit the rails a life runs on. Morning routines owned early, real unpaid chores (contribution, not transaction — Montessori's practical life), analog clocks and paper calendars, and focus stamina grown gently: 10 minutes at 5, 45 by 12.
+Charlotte Mason called habit the rails a life runs on. Morning routines owned early, real unpaid chores (contribution, not transaction — Montessori's practical life), analog clocks and paper calendars, and focus stamina grown gently: 10 minutes at 5, 45 by 12. The research is emphatic: executive function predicts school readiness better than IQ does, and attentional regulation at 4–5 predicts executive functioning at 14–15 — this quiet branch compounds into the teenage self-learner.
 
 **Milestones — you’ll know it’s working when…**
 
@@ -638,6 +642,8 @@ Patterns and algorithms unplugged first (sorting games, recipe-writing), Scratch
 
 Treat AI like the child treats a calculator or a library — a powerful instrument with known failure modes. Teach what a model is (prediction from data), make hallucination-hunting a family sport, set the house rule that AI explains while the child produces, and build WITH it: stories, art, code, research. The verified habit: never repeat what you haven't checked.
 
+**Lineage:** AI4K12's Five Big Ideas (perception, representation & reasoning, learning, natural interaction, societal impact) and the OECD/EC AILit framework (Engage → Create → Manage → Shape AI) — both free, both age-banded; PISA will test AI literacy from 2029.
+
 **Milestones — you’ll know it’s working when…**
 
 - Catches an AI mistake and proves it wrong with a source
@@ -646,6 +652,8 @@ Treat AI like the child treats a calculator or a library — a powerful instrume
 
 **Well-loved resources**
 
+- **AI4K12.org grade-band charts** — the free scope-and-sequence for AI concepts, K–12
+- **OECD/EC AILit Framework** — 19 competences with offline activities included
 - **A family 'Socratic tutor' prompt** — AI that asks before it answers
 - **Hallucination-hunting games** — find the confident nonsense; win dessert
 - **Build-with-AI projects** — co-written books, generated art critiqued and redone
@@ -772,7 +780,9 @@ Eight schools of thought, each holding one deep truth. Take each tradition's loa
 
 #### Montessori · ages 2–12
 
-The prepared environment: child-sized, orderly, everything accessible; freedom within limits; concrete materials for abstract ideas; practical life as curriculum; long unbroken work cycles; mixed ages. Load-bearing idea: design the environment, then trust the child in it.
+The prepared environment: child-sized, orderly, everything accessible; freedom within limits; concrete materials for abstract ideas; practical life as curriculum; long unbroken work cycles; mixed ages. Load-bearing idea: design the environment, then trust the child in it. Evidence (2023 Campbell systematic review, 32 studies): modest academic edge (g≈0.24) but meaningful gains where it counts for this map — executive function (g≈0.36) and children's experience of school (g≈0.41) — strongest in the preschool/elementary years.
+
+**Lineage:** Randolph et al. 2023, Campbell Systematic Reviews — the best-verified evidence base of any alternative pedagogy.
 
 **Well-loved resources**
 
@@ -798,7 +808,7 @@ Grammar stage (4–10): children love facts — feed the memory richly. Logic st
 
 #### Waldorf / Steiner · ages 2–14
 
-Rhythm (daily, weekly, seasonal), imagination before abstraction, arts woven through every subject, handwork, main-lesson deep blocks, and unhurried academics. Load-bearing idea: rhythm and beauty are not decoration — they are how young children metabolize the world.
+Rhythm (daily, weekly, seasonal), imagination before abstraction, arts woven through every subject, handwork, main-lesson deep blocks, and unhurried academics. Load-bearing idea: rhythm and beauty are not decoration — they are how young children metabolize the world. Evidence check: the late-reading start holds up (children first taught at ~7 catch up by ~10 with no lasting disadvantage), and Waldorf students report far better school experience — but measured academic advantages don't materialize, so borrow the rhythm, not the whole cosmology.
 
 #### Reggio Emilia · ages 2–6
 
@@ -819,11 +829,13 @@ One rich topic — the ocean, ancient Rome, bridges — pulls every subject thro
 
 #### Mastery learning · ages 5–16
 
-Bloom's two-sigma finding: tutored, mastery-paced students outperform classrooms by two standard deviations. Never build on an 80%-understood foundation; advance on demonstrated mastery. Load-bearing idea: the gap was never talent — it was pacing, and at home you control pacing.
+The corrected two-sigma story: Bloom's famous experiments bundled tutoring with frequent testing, feedback, and retesting — and the mastery-only group (no tutor at all) still gained ~1.1 SD. Modern meta-analysis puts average tutoring at ~0.4 SD (none of 96 RCTs hit two sigma), while the best-designed software has exceeded it. Load-bearing idea, fully intact: never build on an 80%-understood foundation — mastery pacing with frequent feedback is the single most reliable accelerant, and at home it's free. Plan spaced review too: unpracticed skills fade.
+
+**Lineage:** Bloom 1984; Education Next's 2024 re-examination; Nickow, Oreopoulos & Quan 2020 meta-analysis of 96 randomized tutoring studies.
 
 **Well-loved resources**
 
-- **Bloom's 'The 2 Sigma Problem' (1984)** — four pages that explain the whole homeschool advantage
+- **Bloom's 'The 2 Sigma Problem' (1984)** — the four pages that started it — read with the modern correction in hand
 
 ### Borrow from the nations · ages 2–16
 
@@ -882,6 +894,25 @@ Ten findings sturdy enough to build a childhood on: retrieval practice beats re-
 - **The Knowledge Gap — Wexler** — why knowledge-rich beats skills-only
 - **Peak — Ericsson** — deliberate practice, from its discoverer
 
+### Teaching self-learning itself · ages 3–16
+
+Self-learning is not a personality trait — it is a teachable loop: PLAN (what am I trying to do, what do I already know?), MONITOR (is this working?), EVALUATE (what would I do differently?). The EEF's evidence review rates well-taught metacognition among the highest-impact interventions known (~+7 months of progress per year), observable from age 3 and effective across ages 2–19. Two rules make it work: embed the loop inside real subjects (it transfers poorly as generic 'study skills'), and teach choosing itself — modeling decisions, then letting the child feel monitored consequences. Every stage gate on the left of this map is really this loop, growing up.
+
+**Lineage:** EEF 'Metacognition & Self-Regulated Learning' guidance report; APA/self-determination theory: choice → ownership → self-motivation, and choosing well must be explicitly taught.
+
+**Milestones — you’ll know it’s working when…**
+
+- Before work: the child can say what done looks like
+- Mid-work: notices 'this isn't working' and changes approach
+- After: runs a 2-minute review without prompting by ~12
+- Sets and tracks a personal learning goal each term by ~10
+
+**Well-loved resources**
+
+- **Plan–monitor–evaluate, said out loud** — the parent narrates their own thinking until the child narrates theirs
+- **Weekly review ritual** — what did you learn, what stumped you, what's next — 10 minutes, every week for a decade
+- **EEF guidance report** — free download; the seven recommendations are directly usable at home
+
 ### Rhythms & rituals · ages 2–16
 
 The family operating system that makes a decade sustainable: morning time (30–60 shared minutes of the true and beautiful — read-aloud, poem, song, one problem); loop scheduling instead of guilt-inducing weekly grids; six-week terms with project weeks between; a weekly screen sabbath; a year-end exhibition for grandparents; a portfolio instead of grades. The read-aloud never retires — not even at 16.
@@ -900,7 +931,7 @@ The family operating system that makes a decade sustainable: morning time (30–
 
 ### The parent's changing job · ages 2–16
 
-The role must shrink on purpose: architect of the environment (2–6) → co-learner and coach (6–10) → project manager easing into consultant (10–14) → agent and scout (14+): finding mentors, removing blockers, signing permission slips for ambition. Teach what you love; outsource what you don't (co-ops, tutors, grandparents, AI). And the strongest curriculum you own is being visibly a learner yourself — struggling at something new where the children can watch.
+The role must shrink on purpose: architect of the environment (2–6) → co-learner and coach (6–10) → project manager easing into consultant (10–14) → agent and scout (14+): finding mentors, removing blockers, signing permission slips for ambition. The handover itself is curriculum — research on autonomous learners says choosing well must be taught: model decisions out loud, hand over real choices one at a time, and let monitored consequences do the teaching. Teach what you love; outsource what you don't (co-ops, tutors, grandparents, AI). And the strongest curriculum you own is being visibly a learner yourself — struggling at something new where the children can watch.
 
 **Milestones — you’ll know it’s working when…**
 
@@ -915,13 +946,14 @@ The role must shrink on purpose: architect of the environment (2–6) → co-lea
 
 ### AI tutors, used well · ages 4–16
 
-The honest 2025+ assessment: AI tutoring finally makes Bloom's two-sigma mastery pacing available at kitchen-table prices — infinite patience, any subject, Socratic on request. The failure modes are equally real: outsourced thinking, sycophantic praise, speed-running to shallow coverage. House rules that hold: AI explains, the child produces, the parent audits; no AI before the child has attempted; and the tutor asks questions before giving answers.
+The honest 2025+ numbers: human tutoring averages ~0.4 SD in randomized studies; Khanmigo's algebra RCT found ~0.34 SD; the best-designed tutoring software has exceeded 2 SD — so treat AI tutoring as a powerful mastery-pacing engine, not magic. The borrowable pattern (Alpha School, claims unverified): a short daily mastery block on adaptive tools, afternoons freed for projects and real life. One risk is unique to children: offloading to AI doesn't erode their skills — it prevents them from forming. House rules that hold: foundations before AI in each domain; AI explains, the child produces, the parent audits; and the tutor asks questions before giving answers.
 
 **Milestones — you’ll know it’s working when…**
 
 - The child uses AI to get unstuck, not to get done
 - Parent spot-checks: 'close the laptop and teach it to me'
 - The child can name what the tutor is bad at
+- Unpracticed skills fade — old material loops back on a schedule
 
 **Well-loved resources**
 
